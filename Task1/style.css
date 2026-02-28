@@ -1,0 +1,85 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  scroll-behavior: smooth;
+}
+
+/* NAVBAR */
+nav {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: #cf560b;  /* Initial Color */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 50px;
+  transition: background 0.4s ease, box-shadow 0.4s ease;
+  z-index: 1000;
+}
+
+nav.scrolled {
+  background: #000;  /* Scroll ke baad color */
+  box-shadow: 0 4px 12px rgba(0,0,0,0.6);
+}
+
+.logo {
+  color: #00ffff;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+.nav-links li a {
+  text-decoration: none;
+  color: white;
+  font-size: 16px;
+  transition: 0.3s;
+  position: relative;
+}
+
+/* Hover underline animation */
+.nav-links li a::after {
+  content: "";
+  width: 0%;
+  height: 2px;
+  background: #00ffff;
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  transition: 0.3s;
+}
+
+.nav-links li a:hover::after {
+  width: 100%;
+}
+
+.nav-links li a:hover {
+  color: #00ffff;
+}
+
+/* Sections */
+.section {
+  height: 100vh;
+  /* display: flex; */
+  justify-content: center;
+  align-items: center;
+  color: white;
+  font-size: 40px;
+}
+
+.home { background: linear-gradient(to right, #1e3c72, #2a5298);
+        padding-top: 100px; }
+.about { background: #222; }
+.services { background: #333; }
+.contact { background: #444; }
